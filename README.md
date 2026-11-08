@@ -21,6 +21,7 @@
 | 9장 가상 대기열 | [chapters/ch09-queue/PROMPT.md](chapters/ch09-queue/PROMPT.md) |
 | 10장 Kafka 알림 | [chapters/ch10-kafka/PROMPT.md](chapters/ch10-kafka/PROMPT.md) |
 | 11장 쿠버네티스·부하 테스트 | [chapters/ch11-k8s/PROMPT.md](chapters/ch11-k8s/PROMPT.md) |
+| 12장 화면 붙이기 | [chapters/ch12-ui/PROMPT.md](chapters/ch12-ui/PROMPT.md) |
 
 ## OpenRig 팀 띄우기
 

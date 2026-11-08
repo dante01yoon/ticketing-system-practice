@@ -17,7 +17,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROTECTED_DIRS = ("tests", "e2e")
 MANIFEST = os.path.join(ROOT, "scripts", "test-hashes.json")
-SKIP_DIRS = {"__pycache__", ".pytest_cache", "node_modules"}
+SKIP_DIRS = {"__pycache__", ".pytest_cache", "node_modules",
+             "test-results", "playwright-report", "blob-report", ".playwright"}  # 12장 Playwright 실행 산출물
 SKIP_SUFFIXES = (".pyc", ".pyo")
 
 

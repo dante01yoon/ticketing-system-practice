@@ -1,0 +1,82 @@
+:root {
+  --ink: #1a1a1a;
+  --muted: #595959;
+  --line: #8c8c8c;
+  --soft: #e3e3e3;
+  --dark: #4d4d4d;
+  --lead: 24px; /* 열 글자 칸 + 간격: 무대·범례를 좌석 격자에 맞추는 데 쓴다 */
+  --accent: #0b57d0; /* 강조색은 이 하나: 내 좌석·결제하기 */
+  font-family: system-ui, -apple-system, "Noto Sans KR", sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+html, body { font-size: 16px; margin: 0; }
+* { box-sizing: border-box; }
+main { max-width: 1100px; margin: 0 auto; padding: 8px 12px 24px; }
+h1 { font-size: 1.25rem; margin: 4px 0; }
+h2 { font-size: 1rem; margin: 0 0 8px; }
+p { margin: 6px 0; }
+button { font: inherit; min-height: 40px; padding: 4px 14px; border: 1px solid var(--ink); background: #fff; color: var(--ink); border-radius: 4px; cursor: pointer; }
+button:disabled { cursor: not-allowed; }
+button.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 700; }
+button.link { border: 0; background: none; text-decoration: underline; min-height: 0; padding: 0; }
+.muted { color: var(--muted); }
+[role="alert"] { border: 2px solid var(--ink); background: #fff; padding: 8px 10px; margin: 8px 0; font-weight: 700; }
+
+.concerts { list-style: none; padding: 0; display: grid; gap: 8px; }
+.concerts button { width: 100%; text-align: left; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; }
+.concert-title { font-weight: 700; }
+.queue dt { color: var(--muted); margin-top: 8px; }
+.queue dd { margin: 0; font-size: 1.5rem; font-weight: 700; }
+.queue-head { margin: 4px 0; }
+
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (min-width: 900px) {
+  /* 좌석맵은 내용 폭만큼, 패널은 그 옆에 붙인다 */
+  .layout { grid-template-columns: max-content 300px; gap: 32px; justify-content: center; }
+}
+.seat-map { min-width: 0; }
+.notice { margin: 0 0 8px; }
+.stage { margin: 0 0 8px var(--lead); text-align: center; padding: 6px; background: var(--dark); color: #fff; font-weight: 700; letter-spacing: .3em; }
+.legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 0; margin: 0 0 8px; }
+.legend li { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.swatch { display: inline-block; width: 22px; height: 18px; border-radius: 3px; }
+
+.grid { display: flex; flex-direction: column; gap: 4px; }
+.row { display: flex; align-items: center; gap: 6px; }
+.row-label { width: 18px; flex: none; text-align: center; font-weight: 700; }
+.row-seats { display: flex; gap: 2px; flex: 1; min-width: 0; }
+.seat { flex: 0 0 48px; min-width: 0; height: 40px; padding: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.15; border-width: 2px; border-radius: 4px; font-size: 14px; }
+.seat.after-aisle { margin-left: 22px; }
+.seat-no { font-weight: 700; }
+.seat-st { font-size: 12px; white-space: nowrap; }
+.seat-AVAILABLE { background: #fff; border: 2px solid var(--ink); color: var(--ink); }
+.seat-HELD { background: var(--soft); border: 2px dashed var(--dark); color: var(--ink); }
+.seat-SOLD { background: var(--dark); border: 2px solid var(--dark); color: #fff; }
+.seat-MINE { background: var(--accent); border: 2px solid var(--accent); color: #fff; }
+.seat:disabled.seat-AVAILABLE { border-color: var(--line); color: var(--muted); }
+
+/* 좁은 화면: 좌석이 칸 폭에 맞춰 줄고, 상태 글자는 의도한 단어 단위로 두 줄(12px 유지).
+   모든 좌석 칸의 높이는 같다(상태 글자가 있어도 줄 높이가 변하지 않는다). */
+@media (max-width: 560px) {
+  :root { --lead: 16px; }
+  main { padding: 8px 6px 24px; }
+  .row { gap: 2px; }
+  .row-label { width: 14px; }
+  .row-seats { gap: 1px; }
+  .seat { flex: 1 1 0; height: 48px; justify-content: center; padding: 0; }
+  .seat.after-aisle { margin-left: 6px; }
+  /* 칸 폭(약 33px)에 「선택중」이 한 줄로 안 들어가므로 칸 안에서 두 줄로 접는다. 높이는 고정이라 줄 높이는 그대로. */
+  .seat-st { max-width: 100%; min-width: 0; line-height: 1.1; white-space: normal; text-align: center; word-break: keep-all; overflow-wrap: break-word; }
+}
+
+.panel { border: 1px solid var(--line); padding: 12px; min-width: 0; }
+.hold { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 8px; }
+.hold dt { color: var(--muted); }
+.hold dd { margin: 0; font-weight: 700; }
+.hold strong { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.booking { border: 2px solid var(--ink); padding: 8px 10px; margin: 8px 0; }
+.booking p { margin: 0 0 4px; font-weight: 700; }
+.booking dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 6px 0 0; }
+.booking dd { margin: 0; overflow-wrap: anywhere; }
+.mock button { margin: 0 6px 6px 0; }

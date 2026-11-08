@@ -256,6 +256,8 @@ were handed and what counts as done. If you are setting up a world pack for your
 ## 폴더 소유
 - **test** (`dev-test`): `tests/`, `e2e/` — 테스트만 작성·실행하고 제품 코드는 고치지 않는다.
 - **server** (`dev-server`): `backend/` — 제품 구현. 테스트 파일은 고치지 않는다.
+- **frontend/** (12장 화면, Vite + React + TypeScript): **server** 소유. `frontend/src/api/schema.d.ts`는 `npm run gen:api`로만 만든다(손으로 고치지 않는다).
+- **시연 도구** (`loadtest/buyers.py`, `scripts/check_double_booking.py`, `scripts/reset_demo.py`): **server** 소유. `scripts/`의 나머지는 lead. 계약은 `docs/demo.md`.
 - **lead** (`dev-lead`): `docs/`, `scripts/`, 루트 설정(`CLAUDE.md`, `AGENTS.md`, `.claude/`, `.gitignore` 등).
 - **review** (`dev-review`): 읽기 전용. 발견 사항은 파일 위치·근거와 함께 lead에게 보낸다.
 - 남의 폴더를 고쳐야 하면 직접 고치지 말고 lead에게 큐(`rig queue create`)로 요청한다.

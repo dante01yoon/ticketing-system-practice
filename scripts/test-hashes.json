@@ -23,6 +23,16 @@
     "tests/concurrency/test_concurrent_requests.py": "299e1c28ef5d321c29b4876fdce6fa46db9a0edda665a24bb4fbdf553d27b3da",
     "tests/conftest.py": "99957e7792f7606902b1c000716c5b8365520e6b1b5c61fc214ddbd0883b0649",
     "tests/contract/test_openapi.py": "2aa4a5edeb3bb47369dff7d6be6f953857a622e8f572fc9064ac375876dd583a",
+    "tests/e2e/global-setup.ts": "f42a5139af4284d0285f48e250c227b6618f8019f15457a046d809f052ec9af2",
+    "tests/e2e/package-lock.json": "2df57e87ecc489171f931e87bfabae828f1890ddf79eaa3d8e6f8ccddf64dec7",
+    "tests/e2e/package.json": "326c63a98cbfb6a2d916cbead942096c2aab84f9669dcded7168c05a6d351c9e",
+    "tests/e2e/playwright.config.ts": "a8e5ded8ec9e782f0455c2d4cb0238ca52a48658aec2dcb814ca2b49fcb683fe",
+    "tests/e2e/specs/booking-flow.spec.ts": "3e2ecdecf32ea469b37334a8cf1b759a0442fe5232daa059fa4b80e9a8bb2c03",
+    "tests/e2e/specs/concurrent-select.spec.ts": "0c3931d906f044bc910f36bdd10d4db7dbfd541c6ea4c5ea38787c131390e936",
+    "tests/e2e/specs/helpers.ts": "f2e575619e21835c2a7610942350703e63ade3ff74e90ff3f7c1a2952af42c61",
+    "tests/e2e/specs/layout.spec.ts": "4b6d8eaf04584cc001369cbbf1be00cae2303c223bdad8a82c0f81e8ca426ef1",
+    "tests/e2e/specs/review-followup.spec.ts": "01e355286cf08f5654f9b00c178d06197c2da451e908cb8f023254f0e5867c24",
+    "tests/e2e/tsconfig.json": "0b3c45c4834b2dddd6c58bb208c7748f915055401107e72ce0299342ddce28b1",
     "tests/entrylib.py": "f8b157f3e94d629319a5167f5ef42b035d238f963e20a9929cd2b70c61fce784",
     "tests/events/conftest.py": "ff60ed5c284e23e021e6d121f7bf2fa49076a63168d5fe824420a2e4d1951c13",
     "tests/events/eventslib.py": "409e64e5b02471992b5d2ac96ac87e0b0c1aaff80be295101b81e4563c65a848",
@@ -41,6 +51,9 @@
     "tests/queue/test_entry_token.py": "c2f922acbac3db8b31e5d1a65de395749f6d9844626fc4124a272029b862b448",
     "tests/queue/test_numbers.py": "50387cf97b2d7794847b819cd27ff3949dac002227246462d5d3a74510f7cd5a",
     "tests/queue/test_queue_redis_down.py": "f701887abff562e24d7fe7c2de14ff640aa83eefcd5e455dba59824175f68cef",
+    "tests/scripts/conftest.py": "40e11f09a04b892613cadb4948dcd09941f6134b7bb94c04041bf3dd71fdbf97",
+    "tests/scripts/test_check_double_booking.py": "dee3fdc07e305169c22c8ad88eb67ff7e7b13c35904d2fb6a82ee8c7b7cc0a20",
+    "tests/scripts/test_reset_demo.py": "7ff708d401bd70b6fa44d5d3783ef41dc0cb07f1c496687a0d6fff00987a5762",
     "tests/test_smoke.py": "09b57af9eb9c82a19795528b996df79f0a63afe8ae1c75b0ac38fc9b853aa6ad"
   }
 }
